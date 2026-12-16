@@ -7,7 +7,7 @@
     "Consumer Cyclical"
   ],
   "sector_flows": {
-    "Industrials": 0.0126,
+    "Industrials": 0.0125,
     "Real Estate": -0.0415,
     "Consumer Cyclical": -0.048,
     "Healthcare": -0.0597,
@@ -15,8 +15,8 @@
     "Communication Services": -0.0942,
     "Consumer Defensive": -0.1224,
     "Basic Materials": -0.1247,
-    "Energy": -0.1522,
-    "Technology": -0.1825,
+    "Energy": -0.1525,
+    "Technology": -0.1826,
     "Financial Services": -0.2592
   }
 }
