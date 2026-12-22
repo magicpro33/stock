@@ -1,22 +1,22 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-21",
   "flow_lookback": 21,
   "top_sectors": [
     "Industrials",
     "Communication Services",
-    "Consumer Cyclical"
+    "Energy"
   ],
   "sector_flows": {
-    "Industrials": 0.153,
-    "Communication Services": 0.0907,
-    "Consumer Cyclical": 0.0489,
-    "Technology": 0.0365,
-    "Utilities": 0.0321,
-    "Energy": 0.0297,
-    "Real Estate": -0.0023,
-    "Healthcare": -0.0058,
-    "Basic Materials": -0.0216,
-    "Consumer Defensive": -0.0705,
-    "Financial Services": -0.088
+    "Industrials": 0.1496,
+    "Communication Services": 0.1116,
+    "Energy": 0.0998,
+    "Technology": 0.0467,
+    "Utilities": 0.0276,
+    "Basic Materials": 0.023,
+    "Consumer Cyclical": 0.0201,
+    "Healthcare": 0.0198,
+    "Real Estate": 0.005,
+    "Financial Services": -0.0425,
+    "Consumer Defensive": -0.0823
   }
 }
