@@ -1,25 +1,25 @@
 {
-  "scanned_at_utc": "2026-12-31 03:49 UTC",
-  "scanned_at_display": "2026-12-31 03:49 AM UTC",
-  "elapsed_minutes": 57.5,
-  "total_tickers": 6184,
+  "scanned_at_utc": "2027-01-01 03:52 UTC",
+  "scanned_at_display": "2027-01-01 03:52 AM UTC",
+  "elapsed_minutes": 54.0,
+  "total_tickers": 6185,
   "valid_results": 6393,
-  "target_session": "2026-12-30",
+  "target_session": "2026-12-31",
   "target_coverage": 0.964,
   "target_printed": 6163,
-  "carried_forward": 226,
+  "carried_forward": 225,
   "reused_as_is": 0,
-  "hist_only": 5906,
-  "yahoo_backfill": 278,
-  "hist_incremental": 6162,
-  "hist_full": 22,
+  "hist_only": 5915,
+  "yahoo_backfill": 270,
+  "hist_incremental": 6167,
+  "hist_full": 18,
   "profile_holes": 17,
-  "statement_holes": 22,
+  "statement_holes": 18,
   "field_completeness": 0.8333,
-  "earnings_stamped": 43,
-  "earnings_dated": 4716,
+  "earnings_stamped": 44,
+  "earnings_dated": 4720,
   "last_date_counts": {
-    "2026-12-30": 6163,
+    "2026-12-31": 6163,
     "2026-10-02": 12,
     "2026-12-24": 11,
     "2026-12-21": 8,
@@ -31,6 +31,6 @@
   "exchanges": {
     "sp500": 501,
     "nyse": 2600,
-    "nasdaq": 3583
+    "nasdaq": 3584
   }
 }
